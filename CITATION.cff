@@ -3,6 +3,8 @@ message: "Please cite this analysis if you use it, and cite the original sources
 title: "Why 14 clock comparisons cannot pin down a drift ratio"
 type: software
 version: "v1.0.1"
+doi: "10.5281/zenodo.25437079"
+date-released: 2026-12-20
 authors:
   - family-names: Macias
     given-names: Alfred
