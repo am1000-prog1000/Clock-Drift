@@ -1,0 +1,12 @@
+printed rates and errors in 1e-18/year for alpha, mass ratio, proton g-factor
+[  0.16538133 -32.8421096  -57.97909366] [ 0.25878546 43.3872983  30.49982927]
+residual chi2, slope bound, largest omission bound: 4.403799032563521 0.9566907993937672 1.0381457086148926
+reciprocal rates and errors in 1e-18/year for alpha, mass ratio, proton g-factor
+[  0.16538133  32.8421096  -57.97909366] [ 0.25878546 43.3872983  30.49982927]
+residual chi2, slope bound, largest omission bound: 4.403799032563521 0.9566907993937672 1.0381457086148926
+Cs test rates and errors in 1e-18/year for alpha, mass ratio, proton g-factor
+[  0.16536367  32.72916214 -57.90821429] [ 0.25878546 43.3872983  30.49982927]
+residual chi2, slope bound, largest omission bound: 4.407733308867886 0.952756523089402 1.0339416742144167
+optical test rates and errors in 1e-18/year for alpha, mass ratio, proton g-factor
+[  0.16535597  32.67984115 -57.87725253] [ 0.25878546 43.38720896 30.49976651]
+residual chi2, slope bound, largest omission bound: 4.409444709125106 0.9510451228321823 1.0321126489365584
