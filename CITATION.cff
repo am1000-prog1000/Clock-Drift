@@ -2,8 +2,7 @@ cff-version: 1.2.0
 message: "Please cite this analysis if you use it, and cite the original sources for the clock measurements."
 title: "Why 14 clock comparisons cannot pin down a drift ratio"
 type: software
-version: "v1.0.0"
-commit: "b3ea4daea53fcc8607b9d3e84437f4f887bd586e"
+version: "v1.0.1"
 authors:
   - family-names: Macias
     given-names: Alfred
