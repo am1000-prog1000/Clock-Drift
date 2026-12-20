@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite this analysis if you use it, and cite the original sources for the clock measurements."
+title: "Why 14 clock comparisons cannot pin down a drift ratio"
+type: software
+authors:
+  - family-names: Macias
+    given-names: Alfred
+    affiliation: Independent Researcher
+repository-code: "https://github.com/am1000-prog1000/Clock-Drift"
+url: "https://clock-drift-study.lonefoam1024.chatgpt.site"
+abstract: >-
+  Reproducible reanalysis of 14 clock comparisons compiled in Table 1
+  of Martins (arXiv:2508.18458v1). Under the assumed independent Gaussian
+  errors, no real slope relating the fractional drifts of the proton-to-electron
+  mass ratio and the fine-structure constant is excluded at the 95% level.
+  Includes sign checks and 56 leave-one-out tests.
+  Prepared with assistance from OpenAI ChatGPT. Not peer reviewed.
