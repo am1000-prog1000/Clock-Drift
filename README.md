@@ -1,6 +1,6 @@
 # Why 14 clock comparisons cannot pin down a drift ratio
 
-**By Alfred Macias**  
+**By Alfred Macias** ([ORCID: 0009-0009-6396-3799](https://orcid.org/0009-0009-6396-3799))  
 Independent Researcher in Fundamental Physics and Metrology  
 Fundamental Constants Research
 
